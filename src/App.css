@@ -4,11 +4,15 @@
   padding: 0;
 }
 
+html, body {
+  overflow-x: hidden;
+  width: 100%;
+}
+
 body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
   min-height: 100vh;
-  overflow-x: hidden;
 }
 
 .app {
@@ -17,6 +21,9 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
+  width: 100%;
+  max-width: 100vw;
+  overflow-x: hidden;
 }
 
 .app-header {
@@ -126,6 +133,7 @@ body {
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  max-width: 100%;
 }
 
 .input-section {
@@ -234,15 +242,24 @@ body {
   .main-content {
     flex-direction: column;
     align-items: center;
+    padding: 0 10px;
   }
 
   .spin-section {
     width: 100%;
     max-width: 600px;
   }
+
+  .input-section {
+    width: 100%;
+  }
 }
 
 @media (max-width: 600px) {
+  .app {
+    padding: 10px;
+  }
+
   .app-title {
     font-size: 32px;
   }
@@ -260,6 +277,7 @@ body {
   .spin-section {
     padding: 20px;
     min-height: auto;
+    width: 100%;
   }
 
   .winner-name {
